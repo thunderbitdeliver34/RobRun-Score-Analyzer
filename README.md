@@ -1,11 +1,11 @@
 # RobRun‑Score‑Analyzer
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-dc2626?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-configuration-system"><img src="https://img.shields.io/badge/CONFIGS-PRESETS-0369a1?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a> <a href="#-architecture--modules"><img src="https://img.shields.io/badge/RUNTIME-SPECS-0284c7?style=for-the-badge&logo=code&logoColor=white&labelColor=161b22" alt="RUNTIME"></a>
+ <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0369a1?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a> <a href="#-architecture--modules"><img src="https://img.shields.io/badge/DOWNLOAD-0284c7?style=for-the-badge&logo=code&logoColor=white&labelColor=161b22" alt="RUNTIME"></a>
  <br>
- <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-4f46e5?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a> <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-b45309?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a>
+ <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/DOWNLOAD-4f46e5?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a> <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-b45309?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a>
 </div>
 
 RobRun‑Score‑Analyzer is a full‑stack, cross‑platform tool designed to collect, process, and visualize in‑game scoring data for the popular racing series “RobRun.” Built with Python 3.11, Flask, PostgreSQL, and React, the project offers a robust API layer, a responsive web interface, and a lightweight command‑line client. Whether you are a data‑scientist analyzing performance trends, a developer integrating score‑analytics into a larger system, or a casual player looking to benchmark your races, this repository provides a clean, well‑documented foundation that can be customized to your needs.
